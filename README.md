@@ -17,7 +17,8 @@
 ![LunarVim](https://img.shields.io/badge/-LunarVim-05122A?style=flat&logo=neovim)&nbsp;
 ![Tmux](https://img.shields.io/badge/-Tmux-05122A?style=flat&logo=tmux)&nbsp;\
 
-> Majoring in Systems Analysis and Development at UNICESUMAR
+> Graduated in Systems Analysis and Development at UNICESUMAR
+> Currently working at Simplify Technology LTDA - https://st.dev.br
 > 
 💡 &nbsp; I like to explore new technologies.\
 ✍️ &nbsp; In my free time, I pursue ![Next.js](https://img.shields.io/badge/-Next.js-05122A?style=flat&logo=nextdotjs)&nbsp;
@@ -73,4 +74,4 @@
 
 -----
 <img src="https://github.com/CrisMorgantee/crismorgantee/blob/main/gitprofile.gif" alt="Profile gif" />
-<p>Last Edited on: 20/03/2024</p>
+<p>Last Edited on: 25/08/2025</p>
